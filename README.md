@@ -1,65 +1,107 @@
-# Marrakech — Board Game in C++
 
-Implementation of the Marrakech board game for two players, developed in C++ as the final project for the Introduction to Programming course (1st semester, Systems Engineering — Pontificia Universidad Javeriana, 2025).
+<p align="right">
+  <b>English</b> | <a href="./README.es.md">Español</a>
+</p>
 
----
+# 🧶 Marrakech — Board Game in C++
 
-## Description
+A console-based implementation of the Marrakech board game, developed individually as my final project for the Introduction to Programming course.
 
-Marrakech is a strategy game where two merchants compete to dominate the carpet market in the plaza. Each player moves Hassam (the merchant) across a 7x7 board, places carpets, and collects coins from the opponent when they land on occupied tiles. The player with the most points when all carpets are placed wins.
+![C++](https://img.shields.io/badge/C%2B%2B-cba6f7?style=flat-square&logo=cplusplus&logoColor=1e1e2e)
+![Windows](https://img.shields.io/badge/Platform-Windows-89b4fa?style=flat-square)
+![Console](https://img.shields.io/badge/Interface-Console-f5c2e7?style=flat-square)
 
----
+## 📚 Academic Context
 
-## Gameplay
+- **University:** Pontificia Universidad Javeriana
+- **Degree:** Systems Engineering
+- **Course:** Introduction to Programming
+- **Academic Period:** 2025-10
+- **Semester:** First semester
+- **Project Type:** Individual academic project
 
-Each turn consists of three actions:
+## ✨ Project Overview
 
-1. **Move Hassam**: the player chooses a direction (up, down, left, right) and the dice rolls automatically (1-4). If Hassam exits the board, he follows the border path and re-enters from the other side.
-2. **Pay the opponent**: if Hassam lands on a rival carpet, the current player pays one coin per visible tile of that color, including adjacent carpets of the same color. If the player runs out of coins, they lose the game.
-3. **Place a carpet**: the player places their carpet on two tiles adjacent to Hassam's position, following the allowed overlap rules.
+This project implements a two-player console game using C++.
 
-At the end, each visible carpet half scores one point, plus remaining coins. Highest score wins.
+It was one of my first programming projects and represents my initial experience with structured programming, problem-solving and the development of interactive applications.
 
----
+## 🎮 Features
 
-## Features
+- Interactive console interface with colored output.
+- Board representation using a two-dimensional array.
+- Player and game state management.
+- Random dice generation.
+- Input and game operation validation.
+- Score calculation and winner determination.
+- Game results exported to a text file.
 
-- 7x7 board rendered in the console with ANSI colors
-- Hassam displayed with current facing direction
-- Random dice roll using `rand()` with `srand(time(0))` seed
-- Full movement and carpet placement validation
-- Payment system with adjacent same-color carpet calculation
-- End-of-game detection by coins or carpets exhausted
-- Final score calculation and winner declaration
-- Game result exported to `resultado_partida.txt`
+## 🧠 Programming Concepts
 
----
+| Concept | Application |
+| --- | --- |
+| Structures (`struct`) | Representation of player information |
+| Two-dimensional arrays | Board representation |
+| Functions | Organization of game operations |
+| Loops and conditionals | Game flow and validations |
+| Random numbers | Dice generation |
+| File I/O | Exporting game results |
 
-## How to compile and run
+## 📂 Project Structure
 
-Requires Windows (`windows.h` is used for console color support).
-
-**With g++:**
-```bash
-g++ Juego_de_Marrakech_Isabella_Hermosa_Losada.cpp -o marrakech
-./marrakech
+```
+marrakech-board-game/
+├── main.cpp
+├── .gitignore
+├── README.md
+└── README.es.md
 ```
 
-Or run the `.exe` file included in the repository directly.
+The repository also preserves documents associated with the original academic assignment.
+
+## 🚀 Getting Started
+
+### Requirements
+
+- Windows.
+- A C++ compiler compatible with Windows, such as MinGW-w64.
+- Git.
+
+The source code uses `windows.h` and is not currently portable to macOS or Linux.
+
+### Clone
+
+```bash
+git clone https://github.com/Isa21087/marrakech-board-game.git
+cd marrakech-board-game
+```
+
+### Compile
+
+```powershell
+g++ main.cpp -o marrakech.exe
+```
+
+### Run
+
+```powershell
+.\marrakech.exe
+```
+
+The program generates `resultado_partida.txt` when exporting game results.
+
+## 🎯 Learning Objectives
+
+- Develop programming logic and problem-solving skills.
+- Apply fundamental C++ concepts.
+- Organize a program using functions and structures.
+- Work with arrays and files.
+- Develop an interactive console application.
+
+## 🌱 Learning Journey
+
+This repository preserves the original academic implementation as a record of my development during the first semester of Systems Engineering.
 
 ---
 
-## Files
-
-| File | Description |
-|---|---|
-| `Juego_de_Marrakech_Isabella_Hermosa_Losada.cpp` | Full source code |
-| `Juego_de_Marrakech_Isabella_Hermosa_Losada.exe` | Windows executable |
-| `resultado_partida.txt` | Result of the last game played |
-| `Instrucciones_marrakech.pdf` | Original project brief (Spanish) |
-
----
-
-## Tech Stack
-
-`C++` `Structs` `File I/O` `ANSI escape codes` `Random` `Console UI`
+Developed individually at Pontificia Universidad Javeriana.
