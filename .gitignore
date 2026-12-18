@@ -1,0 +1,15 @@
+# Compiled files
+*.exe
+*.o
+*.out
+/marrakech
+
+# Generated game results
+resultado_partida.txt
+
+# IDE configuration
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
